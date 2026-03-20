@@ -1,0 +1,9 @@
+ipykernel
+
+torch
+numpy
+pandas
+indic-nlp-library
+matplotlib
+scikit-learn
+nltk
